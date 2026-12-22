@@ -1,16 +1,1 @@
 @import "tailwindcss";
-
-#allo {
-background-image: url(../../public/images/Gemini_Generated_Image_8emrin8emrin8emr.jpeg);
-background-repeat: no-repeat;
-background-size: cover;
-}
-
-#ana {
-background-image: url(../../public/images/image.png);
-background-repeat: no-repeat;
-background-size: cover;
-background-position: top;
-height: 600px;
-
-}

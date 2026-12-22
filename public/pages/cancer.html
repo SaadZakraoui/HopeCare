@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HopeCare | Cancer Types</title>
+
+    <link href="../css/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/input.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body class="bg-[#FFF5F9] text-[#401A35] font-[Poppins] antialiased selection:bg-pink-200">
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-white/95 shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center gap-4">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-5xl text-[#E85A91]">♡</span>
+                <div>
+                    <h1 class="text-2xl font-extrabold">
+                        Hope<span class="text-[#F28C45]">Care</span>
+                    </h1>
+                    <p class="text-xs">Together Against Cancer</p>
+                </div>
+            </a>
+
+            <div class="flex flex-wrap items-center gap-5 text-sm font-semibold">
+                <a href="../../index.html" class="hover:text-[#F28C45]">Home</a>
+                <a href="./about.html" class="hover:text-[#F28C45] transition">About Us</a>
+                <a href="./cancer-types.html" class="text-[#E85A91]">Cancer Types</a>
+                <a href="pages/prevention.html" class="hover:text-[#F28C45] transition">Prevention & Awareness</a>
+                <a href="pages/treatment.html" class="hover:text-[#F28C45] transition">Treatment & Care</a>
+                <a href="pages/library.html" class="hover:text-[#F28C45] transition">Document Library</a>
+            </div>
+
+            <a href="pages/solutions.html"
+                class="bg-[#F28C45] text-white px-6 py-3 rounded-full hover:bg-[#E85A91] transition font-semibold flex justify-center items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                    <path d="M3 7l9 6l9 -6" />
+                </svg>
+                Contact Us
+            </a>
+        </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="relative overflow-hidden bg-gradient-to-r from-[#FDE6F0] via-[#FCE5EE] to-[#FAD4E4]">
+        <div class="max-w-[1200px] mx-auto px-6 min-h-[300px] flex items-center relative z-10">
+            <div class="w-full lg:w-[55%] py-10">
+                <div class="flex items-center gap-3 mb-2">
+                    <p class="text-[#F28C45] font-bold text-[13px]">Cancer Types</p>
+                    <div class="h-[1.5px] w-20 bg-[#F28C45]/60"></div>
+                </div>
+                <h1 class="text-[44px] font-extrabold text-[#401A35] leading-[1.12] tracking-tight mb-4">
+                    Know More,<br />Take Action
+                </h1>
+                <p class="text-[#4c3244] text-[15px] leading-relaxed max-w-[430px] mb-6">
+                    Learn about the different types of cancer, their symptoms and how to prevent them.
+                </p>
+                <a href="#types"
+                    class="inline-flex items-center gap-2 bg-[#F28C45] hover:bg-[#E85A91] text-white font-bold text-[13.5px] px-6 py-3 rounded-full shadow-sm transition">
+                    <span>Explore Cancer Types</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hidden lg:block absolute right-0 top-0 bottom-0 w-[50%]">
+            <div class="relative w-full h-full">
+                <img src="../images/photo-5.jpg" alt="Hands holding pink ribbon"
+                    class="w-full h-full object-cover object-center" />
+                <div class="absolute inset-0 bg-gradient-to-r from-[#FCE5EE] via-[#FCE5EE]/50 to-transparent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TYPES OF CANCER ================= -->
+    <section id="types" class="py-10 bg-white">
+        <div class="max-w-[1140px] mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <div class="flex items-center justify-center gap-3 mb-1">
+                    <div class="h-[1.5px] w-16 bg-[#F28C45]/60"></div>
+                    <p class="text-[#F28C45] font-bold text-[13px]">Common Types</p>
+                    <div class="h-[1.5px] w-16 bg-[#F28C45]/60"></div>
+                </div>
+                <h2 class="text-[31px] font-extrabold text-[#401A35] mb-1.5">Types of Cancer</h2>
+                <p class="text-[#4b3343] text-[14.5px]">Explore the most common types of cancer:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- Breast Cancer -->
+                <div class="bg-[#FFF5FA] border border-pink-100 rounded-2xl p-3 flex items-center gap-4 hover:shadow-md transition">
+                    <div class="w-28 h-24 rounded-xl overflow-hidden shrink-0 bg-pink-100 flex items-center justify-center">
+                        <img src="../images/photo-6.jpg" alt="Breast Cancer" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="flex-1 py-1">
+                        <h3 class="font-extrabold text-[16px] text-[#401A35] leading-tight mb-1">Breast<br />Cancer</h3>
+                        <p class="text-[12px] text-[#5b4254] leading-snug">The most common cancer among women.</p>
+                    </div>
+                    <a href="#"
+                        class="w-7 h-7 rounded-full bg-[#FCE0EC] text-[#E85A91] flex items-center justify-center shrink-0 self-end mb-1 mr-1 hover:bg-[#E85A91] hover:text-white transition">
+                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                    </a>
+                </div>
+
+                <!-- Lung Cancer -->
+                <div class="bg-[#FFF5FA] border border-pink-100 rounded-2xl p-3 flex items-center gap-4 hover:shadow-md transition">
+                    <div class="w-28 h-24 rounded-xl overflow-hidden shrink-0 bg-pink-100 flex items-center justify-center">
+                        <img src="../images/photo-7.jpg" alt="Lung Cancer" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="flex-1 py-1">
+                        <h3 class="font-extrabold text-[16px] text-[#401A35] leading-tight mb-1">Lung<br />Cancer</h3>
+                        <p class="text-[12px] text-[#5b4254] leading-snug">Affects the lungs and can be caused by smoking.</p>
+                    </div>
+                    <a href="#"
+                        class="w-7 h-7 rounded-full bg-[#FCE0EC] text-[#E85A91] flex items-center justify-center shrink-0 self-end mb-1 mr-1 hover:bg-[#E85A91] hover:text-white transition">
+                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                    </a>
+                </div>
+
+                <!-- Prostate Cancer -->
+                <div class="bg-[#FFF5FA] border border-pink-100 rounded-2xl p-3 flex items-center gap-4 hover:shadow-md transition">
+                    <div class="w-28 h-24 rounded-xl overflow-hidden shrink-0 bg-blue-100 flex items-center justify-center">
+                        <img src="../images/photo-8.jpg" alt="Prostate Cancer" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="flex-1 py-1">
+                        <h3 class="font-extrabold text-[16px] text-[#401A35] leading-tight mb-1">Prostate<br />Cancer</h3>
+                        <p class="text-[12px] text-[#5b4254] leading-snug">Affects the prostate gland in men.</p>
+                    </div>
+                    <a href="#"
+                        class="w-7 h-7 rounded-full bg-[#FCE0EC] text-[#E85A91] flex items-center justify-center shrink-0 self-end mb-1 mr-1 hover:bg-[#E85A91] hover:text-white transition">
+                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                    </a>
+                </div>
+
+                <!-- Colorectal Cancer -->
+                <div class="bg-[#FFF5FA] border border-pink-100 rounded-2xl p-3 flex items-center gap-4 hover:shadow-md transition">
+                    <div class="w-28 h-24 rounded-xl overflow-hidden shrink-0 bg-pink-100 flex items-center justify-center">
+                        <img src="../images/photo-9.jpg" alt="Colorectal Cancer" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="flex-1 py-1">
+                        <h3 class="font-extrabold text-[16px] text-[#401A35] leading-tight mb-1">Colorectal<br />Cancer</h3>
+                        <p class="text-[12px] text-[#5b4254] leading-snug">Affects the colon or rectum.</p>
+                    </div>
+                    <a href="#"
+                        class="w-7 h-7 rounded-full bg-[#FCE0EC] text-[#E85A91] flex items-center justify-center shrink-0 self-end mb-1 mr-1 hover:bg-[#E85A91] hover:text-white transition">
+                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                    </a>
+                </div>
+
+                <!-- Skin Cancer -->
+                <div class="bg-[#FFF5FA] border border-pink-100 rounded-2xl p-3 flex items-center gap-4 hover:shadow-md transition">
+                    <div class="w-28 h-24 rounded-xl overflow-hidden shrink-0 bg-pink-100 flex items-center justify-center">
+                        <img src="../images/photo-10.jpg" alt="Skin Cancer" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="flex-1 py-1">
+                        <h3 class="font-extrabold text-[16px] text-[#401A35] leading-tight mb-1">Skin<br />Cancer</h3>
+                        <p class="text-[12px] text-[#5b4254] leading-snug">Can occur in any part of the skin.</p>
+                    </div>
+                    <a href="#"
+                        class="w-7 h-7 rounded-full bg-[#FCE0EC] text-[#E85A91] flex items-center justify-center shrink-0 self-end mb-1 mr-1 hover:bg-[#E85A91] hover:text-white transition">
+                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                    </a>
+                </div>
+
+                <!-- Blood Cancer -->
+                <div class="bg-[#FFF5FA] border border-pink-100 rounded-2xl p-3 flex items-center gap-4 hover:shadow-md transition">
+                    <div class="w-28 h-24 rounded-xl overflow-hidden shrink-0 bg-red-100 flex items-center justify-center">
+                        <img src="../images/photo-11.jpg" alt="Blood Cancer" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="flex-1 py-1">
+                        <h3 class="font-extrabold text-[16px] text-[#401A35] leading-tight mb-1">Blood<br />Cancer</h3>
+                        <p class="text-[12px] text-[#5b4254] leading-snug">Affects the blood and bone marrow.</p>
+                    </div>
+                    <a href="#"
+                        class="w-7 h-7 rounded-full bg-[#FCE0EC] text-[#E85A91] flex items-center justify-center shrink-0 self-end mb-1 mr-1 hover:bg-[#E85A91] hover:text-white transition">
+                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EARLY DETECTION ================= -->
+    <section class="pb-6 bg-white">
+        <div class="max-w-[1140px] mx-auto px-6">
+            <div
+                class="relative rounded-2xl overflow-hidden bg-gradient-to-r from-[#FDE3EE] via-[#FCE5EE] to-[#FAD8E6] p-8 flex flex-col md:flex-row items-center justify-between gap-6 min-h-[200px]">
+                <div class="flex-1 z-10">
+                    <div class="flex items-center gap-3 mb-2">
+                        <p class="text-[#F28C45] font-bold text-[13px]">Learn &amp; Prevent</p>
+                        <div class="h-[1.5px] w-16 bg-[#F28C45]/60"></div>
+                    </div>
+                    <h2 class="text-[28px] font-extrabold text-[#401A35] mb-2">Early Detection Saves Lives</h2>
+                    <p class="text-[#4b3343] text-[14px] leading-relaxed max-w-md mb-5">
+                        Regular check-ups can help detect cancer early,<br />
+                        increase the chances of successful treatment,<br />
+                        and save lives.
+                    </p>
+                    <a href="#"
+                        class="inline-flex items-center gap-2 bg-[#F28C45] hover:bg-[#E85A91] text-white font-bold text-[13px] px-5 py-2.5 rounded-full shadow-sm transition">
+                        <span>Learn How to Prevent Cancer</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <div class="hidden md:flex items-center justify-center w-72 shrink-0">
+                    <img src="../images/photo-12.jpg" alt="Early Detection"
+                        class="w-full h-44 object-cover rounded-xl shadow-sm" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= COMMON SYMPTOMS ================= -->
+    <section class="py-4 bg-white">
+        <div class="max-w-[1140px] mx-auto px-6">
+            <div
+                class="relative rounded-2xl overflow-hidden bg-gradient-to-r from-[#FFF2F8] via-[#FFF5FA] to-[#FDE9F2] p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex-1 z-10">
+                    <div class="flex items-center gap-3 mb-2">
+                        <p class="text-[#F28C45] font-bold text-[13px]">Recognize the Signs</p>
+                        <div class="h-[1.5px] w-16 bg-[#F28C45]/60"></div>
+                    </div>
+                    <h2 class="text-[28px] font-extrabold text-[#401A35] mb-2">Common Symptoms</h2>
+                    <p class="text-[#4b3343] text-[14px] leading-relaxed max-w-lg mb-4">
+                        Be aware of the possible symptoms. If you notice any unusual changes, consult a doctor.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2 text-[13.5px] font-medium text-[#4b3343]">
+                        <div class="flex items-center gap-2">
+                            <span class="w-4 h-4 rounded-full bg-[#F28C45] text-white flex items-center justify-center text-[9px]">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <span>A lump or unusual swelling</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-4 h-4 rounded-full bg-[#F28C45] text-white flex items-center justify-center text-[9px]">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <span>Changes in the skin</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-4 h-4 rounded-full bg-[#F28C45] text-white flex items-center justify-center text-[9px]">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <span>Persistent fatigue</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-4 h-4 rounded-full bg-[#F28C45] text-white flex items-center justify-center text-[9px]">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <span>Ongoing pain</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-4 h-4 rounded-full bg-[#F28C45] text-white flex items-center justify-center text-[9px]">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <span>Unexplained weight loss</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-4 h-4 rounded-full bg-[#F28C45] text-white flex items-center justify-center text-[9px]">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <span>Changes in bowel habits</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden md:block w-64 shrink-0">
+                    <img src="../images/photo-13.jpg" alt="Symptoms"
+                        class="w-full h-44 object-cover rounded-xl shadow-sm" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PREVENTION TIPS ================= -->
+    <section class="py-4 bg-white">
+        <div class="max-w-[1140px] mx-auto px-6">
+            <div
+                class="relative rounded-2xl overflow-hidden bg-gradient-to-r from-[#FDE8DF] via-[#FFF0E8] to-[#FDE3EE] p-7 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="hidden md:flex items-center justify-center w-40 shrink-0">
+                    <div class="w-28 h-28 rounded-full bg-white/70 flex items-center justify-center shadow-sm border border-pink-200">
+                        <i class="fa-solid fa-shield-heart text-5xl text-[#E85A91]"></i>
+                    </div>
+                </div>
+
+                <div class="flex-1 text-center">
+                    <div class="flex items-center justify-center gap-3 mb-1">
+                        <div class="h-[1.5px] w-12 bg-[#F28C45]/60"></div>
+                        <p class="text-[#F28C45] font-bold text-[13px]">Prevention Tips</p>
+                        <div class="h-[1.5px] w-12 bg-[#F28C45]/60"></div>
+                    </div>
+                    <h2 class="text-[26px] font-extrabold text-[#401A35] mb-1">How to Reduce Your Risk</h2>
+                    <p class="text-[#4b3343] text-[13.5px] mb-5">Healthy choices can help lower your risk of cancer.</p>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm mb-1.5">
+                                <i class="fa-solid fa-apple-whole text-[#E85A91] text-lg"></i>
+                            </div>
+                            <span class="text-[12px] font-bold text-[#401A35]">Eat Healthy</span>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm mb-1.5">
+                                <i class="fa-solid fa-person-running text-[#E85A91] text-lg"></i>
+                            </div>
+                            <span class="text-[12px] font-bold text-[#401A35]">Be Active</span>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm mb-1.5">
+                                <i class="fa-solid fa-ban text-[#E85A91] text-lg"></i>
+                            </div>
+                            <span class="text-[12px] font-bold text-[#401A35]">Avoid Smoking</span>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm mb-1.5">
+                                <i class="fa-solid fa-sun text-[#F28C45] text-lg"></i>
+                            </div>
+                            <span class="text-[12px] font-bold text-[#401A35]">Protect Your Skin</span>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm mb-1.5">
+                                <i class="fa-solid fa-calendar-check text-[#E85A91] text-lg"></i>
+                            </div>
+                            <span class="text-[12px] font-bold text-[#401A35] leading-tight">Get<br />Screened Regularly</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="py-5 bg-white">
+        <div class="max-w-[1140px] mx-auto px-6">
+            <div
+                class="relative rounded-2xl overflow-hidden bg-gradient-to-r from-[#FDE3EE] via-[#FCE5EE] to-[#FAD8E6] px-8 py-5 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div>
+                    <h2 class="text-[22px] font-extrabold text-[#401A35] mb-1">Together Against Cancer</h2>
+                    <p class="text-[#4b3343] text-[13.5px]">
+                        Let's raise awareness, support each other, and bring hope to all.
+                    </p>
+                </div>
+
+                <a href="#"
+                    class="inline-flex items-center gap-2 bg-[#F28C45] hover:bg-[#E85A91] text-white font-bold text-[13px] px-6 py-2.5 rounded-full shadow-sm transition shrink-0">
+                    <span>Join Our Mission</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+
+                <div class="hidden md:block text-[#E85A91] text-4xl opacity-80">
+                    <i class="fa-solid fa-ribbon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-[#401A35] text-white pt-16 px-8 mt-4">
+        <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+            <div>
+                <h2 class="text-3xl font-extrabold">
+                    Hope<span class="text-[#F28C45]">Care</span>
+                </h2>
+                <p class="text-gray-300 mt-4 text-sm leading-7">
+                    Together Against Cancer.<br />
+                    Because every life matters.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-5">Quick Links</h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="index.html" class="hover:text-[#F28C45] transition">Home</a></li>
+                    <li><a href="pages/about.html" class="hover:text-[#F28C45] transition">About Us</a></li>
+                    <li><a href="pages/cancer-types.html" class="hover:text-[#F28C45] transition">Cancer Types</a></li>
+                    <li><a href="pages/prevention.html" class="hover:text-[#F28C45] transition">Prevention</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-5">Our Pages</h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="pages/treatment.html" class="hover:text-[#F28C45] transition">Treatment & Care</a></li>
+                    <li><a href="pages/library.html" class="hover:text-[#F28C45] transition">Document Library</a></li>
+                    <li><a href="pages/solutions.html" class="hover:text-[#F28C45] transition">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-5">Contact Us</h3>
+                <p class="text-gray-300 text-sm leading-8">
+                    📍 Morocco<br />
+                    ✉ contact@hopecare.com<br />
+                    ☎ +212 5 37 00 00 00
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto border-t border-white/20 mt-12 py-7 text-center text-sm text-gray-300">
+            © 2026 HopeCare. All Rights Reserved.
+            <p class="mt-2">Together Against Cancer ❤️</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
