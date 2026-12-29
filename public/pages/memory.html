@@ -6,25 +6,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>HopeCare | In Loving Memory</title>
 
-    <!-- Tailwind CDN باش يخدم مباشرة -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/output.css">
 
-    <!-- Google Fonts -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- Font Awesome -->
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
     <style>
         body {
             font-family: 'Poppins', sans-serif;
         }
+
         .font-serif-title {
             font-family: 'Playfair Display', serif;
+        }
+
+        .memory-hero-overlay {
+            background: linear-gradient(90deg,
+                    rgba(253, 238, 241, 0.96) 0%,
+                    rgba(252, 227, 233, 0.88) 38%,
+                    rgba(245, 205, 215, 0.35) 65%,
+                    rgba(245, 205, 215, 0.05) 100%);
         }
     </style>
 </head>
@@ -79,48 +87,83 @@
         </nav>
     </header>
 
-  
-    <section class="relative overflow-hidden bg-gradient-to-r from-[#FAD4E4] via-[#FCE5EE] to-[#F8C8DC] py-14 px-6">
-        <div class="absolute inset-0">
-            <img src="../images/simo.jpg"
-                alt="Memorial Sky" class="w-full h-full object-cover opacity-25" />
-            <div class="absolute inset-0 bg-gradient-to-r from-[#FAD4E4]/80 via-[#FFF2F8]/70 to-[#FAD4E4]/80"></div>
+    <div class="relative min-h-140 lg:min-h-165 w-full flex flex-col justify-between overflow-hidden">
+
+
+        <div class="absolute inset-0 z-0">
+            <img src="../images/me.jpg" alt="Memorial candle and pink roses"
+                class="w-full h-full object-cover object-right" />
+
+            <div class="absolute inset-0 bg-linear-to-r from-[#fce8ec] via-[#f8d5de]/80 to-transparent"></div>
+            <div class="absolute inset-0 memory-hero-overlay"></div>
         </div>
 
-        <div class="max-w-[1140px] mx-auto relative z-10 text-center">
-            <div class="flex items-center justify-center gap-4 mb-3">
-                <div class="h-[1.5px] w-16 bg-[#401A35]/40"></div>
-                <i class="fa-regular fa-heart text-[#E85A91] text-3xl"></i>
-                <div class="h-[1.5px] w-16 bg-[#401A35]/40"></div>
-            </div>
 
-            <h1 class="font-serif-title text-[42px] sm:text-[52px] font-bold text-[#401A35] leading-tight mb-3">
-                In Loving Memory
-            </h1>
+        <div class="relative z-20 w-full max-w-[1140px] mx-auto px-6 pt-10 pb-28 lg:pb-36 flex-grow flex items-center">
+            <div class="max-w-xl">
 
-            <p class="font-serif-title italic text-[18px] sm:text-[20px] text-[#4b3343] max-w-2xl mx-auto leading-relaxed mb-5">
-                Their love, their courage, and their stories<br />
-                will always live on in our hearts.
-            </p>
 
-            <div class="flex items-center justify-center gap-4">
-                <div class="h-[1.5px] w-20 bg-[#401A35]/40"></div>
-                <i class="fa-solid fa-heart text-[#401A35] text-sm"></i>
-                <div class="h-[1.5px] w-20 bg-[#401A35]/40"></div>
+                <div class="flex items-center gap-4 mb-4">
+                    <span class="w-16 h-0.5 bg-[#F28C45]/80"></span>
+                    <svg class="w-7 h-7 text-[#E85A91]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                    <span class="w-16 h-0.5 bg-[#F28C45]/80"></span>
+                </div>
+
+
+                <h1 class="text-5xl sm:text-6xl lg:text-[74px] font-extrabold tracking-tight leading-[1.02] mb-5">
+                    <span class="block text-[#320d3e]">In Loving</span>
+                    <span class="block text-[#eb4395]">Memory</span>
+                </h1>
+
+
+                <p class="text-base sm:text-lg text-[#320d3e]/90 font-normal leading-relaxed mb-7 max-w-md">
+                    Forever in our hearts. Their courage, love, and strength continue to inspire us.
+                </p>
+
+                <a href="#leave-message"
+                    class="inline-flex items-center gap-3 bg-gradient-to-r from-[#f3489a] to-[#eb3b8e] hover:from-[#e03586] hover:to-[#d32778] text-white font-medium text-[15px] px-7 py-3.5 rounded-full shadow-lg shadow-pink-500/30 transition-all duration-300 transform hover:-translate-y-0.5 group">
+                    <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                    <span>Share a Message</span>
+                    <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+
             </div>
         </div>
-    </section>
 
-    <!-- ================= THEIR MEMORIES LIVE ON ================= -->
-    <section class="max-w-[1140px] mx-auto px-6 py-8">
-        <div class="rounded-3xl bg-gradient-to-r from-[#FDE3EE] via-[#FFF2F8] to-[#FDE3EE] p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center shadow-sm">
+
+        <div class="absolute bottom-0 left-0 w-full z-10 pointer-events-none">
+            <svg viewBox="0 0 1440 140" class="w-full h-auto block" preserveAspectRatio="none">
+                <path fill="#f69356" d="M0,95 C320,145 650,120 920,95 C1150,72 1320,68 1440,85 L1440,140 L0,140 Z"
+                    opacity="0.9" />
+                <path fill="#eb4395" d="M0,85 C240,15 540,25 820,72 C1080,115 1280,80 1440,62 L1440,140 L0,140 Z" />
+                <path fill="#fdf7fa" d="M0,98 C240,28 540,38 820,85 C1080,128 1280,93 1440,75 L1440,140 L0,140 Z" />
+            </svg>
+        </div>
+
+    </div>
+
+    <section class="max-w-285 mx-auto px-6 py-8">
+        <div
+            class="rounded-3xl bg-linear-to-r from-[#FDE3EE] via-[#FFF2F8] to-[#FDE3EE] p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center shadow-sm">
 
             <div class="lg:col-span-7 flex items-start gap-4">
                 <i class="fa-regular fa-heart text-[#E85A91] text-3xl mt-1 shrink-0"></i>
                 <div>
                     <h2 class="text-[24px] font-extrabold text-[#401A35] mb-1">Their Memories Live On</h2>
                     <p class="text-[#4b3343] text-[13.5px] leading-relaxed max-w-lg">
-                        Though they are no longer with us, their strength inspires us, their kindness guides us, and their love remains forever.
+                        Though they are no longer with us, their strength inspires us, their kindness guides us, and
+                        their love remains forever.
                     </p>
                 </div>
             </div>
@@ -137,7 +180,6 @@
         </div>
     </section>
 
-    <!-- ================= DEDICATED TO THEIR STORIES ================= -->
     <section class="max-w-[1140px] mx-auto px-6 py-4">
         <div class="text-center mb-7">
             <div class="flex items-center justify-center gap-3 mb-1">
@@ -151,11 +193,10 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
-            <!-- Person 1 -->
+
             <div class="bg-white rounded-2xl border border-pink-100 overflow-hidden shadow-sm flex items-stretch">
                 <div class="w-28 shrink-0 overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80"
-                        alt="Fatima El Amrani" class="w-full h-full object-cover" />
+                    <img src="../images/huja.jpg" alt="Fatima El Amrani" class="w-full h-full object-cover" />
                 </div>
                 <div class="p-3.5 flex flex-col justify-between">
                     <div>
@@ -174,8 +215,7 @@
             <!-- Person 2 -->
             <div class="bg-white rounded-2xl border border-pink-100 overflow-hidden shadow-sm flex items-stretch">
                 <div class="w-28 shrink-0 overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80"
-                        alt="Ahmed Benali" class="w-full h-full object-cover" />
+                    <img src="../images/imad.jpg" alt="Ahmed Benali" class="w-full h-full object-cover" />
                 </div>
                 <div class="p-3.5 flex flex-col justify-between">
                     <div>
@@ -191,11 +231,10 @@
                 </div>
             </div>
 
-            <!-- Person 3 -->
+
             <div class="bg-white rounded-2xl border border-pink-100 overflow-hidden shadow-sm flex items-stretch">
                 <div class="w-28 shrink-0 overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80"
-                        alt="Sara El Idrissi" class="w-full h-full object-cover" />
+                    <img src="../images/annna.jpg" alt="Sara El Idrissi" class="w-full h-full object-cover" />
                 </div>
                 <div class="p-3.5 flex flex-col justify-between">
                     <div>
@@ -211,9 +250,11 @@
                 </div>
             </div>
 
-            <!-- Person 4 -->
-            <div class="bg-gradient-to-b from-[#FDE3EE] to-[#FAD4E4] rounded-2xl border border-pink-100 overflow-hidden shadow-sm flex flex-col items-center justify-between p-4 text-center">
-                <div class="w-24 h-20 rounded-full bg-[#F5C6DC] flex items-center justify-center text-[#E85A91] text-4xl mb-2 relative">
+
+            <div
+                class="bg-linear-to-b from-[#FDE3EE] to-[#FAD4E4] rounded-2xl border border-pink-100 overflow-hidden shadow-sm flex flex-col items-center justify-between p-4 text-center">
+                <div
+                    class="w-24 h-20 rounded-full bg-[#F5C6DC] flex items-center justify-center text-[#E85A91] text-4xl mb-2 relative">
                     <i class="fa-solid fa-user"></i>
                     <i class="fa-solid fa-fire text-amber-400 text-sm absolute bottom-0 right-2"></i>
                 </div>
@@ -226,14 +267,13 @@
         </div>
     </section>
 
-    <!-- ================= LEAVE A MESSAGE ================= -->
-    <section class="max-w-[1140px] mx-auto px-6 py-8">
-        <div class="rounded-3xl bg-gradient-to-r from-[#FDE3EE] via-[#FFF2F8] to-[#FDE3EE] p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-sm">
+    <section id="leave-message" class="max-w-285 mx-auto px-6 py-8">
+        <div
+            class="rounded-3xl bg-linear-to-r from-[#FDE3EE] via-[#FFF2F8] to-[#FDE3EE] p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-sm">
 
             <div class="lg:col-span-4 text-center">
                 <div class="rounded-2xl overflow-hidden shadow-sm h-48 mb-4">
-                    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80"
-                        alt="Candle and Roses" class="w-full h-full object-cover" />
+                    <img src="../images/photo-3.jpg" alt="Candle and Roses" class="w-full h-full object-cover" />
                 </div>
                 <p class="font-serif-title italic text-[18px] text-[#401A35] font-bold">
                     Your message<br />can bring comfort ♡
@@ -292,7 +332,6 @@
         </div>
     </section>
 
-    <!-- ================= MESSAGES OF LOVE ================= -->
     <section class="max-w-[1140px] mx-auto px-6 py-6">
         <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
             <div class="flex items-start gap-3">
@@ -312,7 +351,8 @@
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
             <div class="bg-white rounded-2xl p-4 border border-pink-100 shadow-sm flex items-start gap-3">
-                <div class="w-9 h-9 rounded-full bg-[#F28C45] text-white font-bold text-sm flex items-center justify-center shrink-0">
+                <div
+                    class="w-9 h-9 rounded-full bg-[#F28C45] text-white font-bold text-sm flex items-center justify-center shrink-0">
                     S
                 </div>
                 <div class="flex-1">
@@ -323,7 +363,8 @@
             </div>
 
             <div class="bg-white rounded-2xl p-4 border border-pink-100 shadow-sm flex items-start gap-3">
-                <div class="w-9 h-9 rounded-full bg-[#F28C45] text-white font-bold text-sm flex items-center justify-center shrink-0">
+                <div
+                    class="w-9 h-9 rounded-full bg-[#F28C45] text-white font-bold text-sm flex items-center justify-center shrink-0">
                     M
                 </div>
                 <div class="flex-1">
@@ -334,7 +375,8 @@
             </div>
 
             <div class="bg-white rounded-2xl p-4 border border-pink-100 shadow-sm flex items-start gap-3">
-                <div class="w-9 h-9 rounded-full bg-[#F64B8A] text-white font-bold text-sm flex items-center justify-center shrink-0">
+                <div
+                    class="w-9 h-9 rounded-full bg-[#F64B8A] text-white font-bold text-sm flex items-center justify-center shrink-0">
                     N
                 </div>
                 <div class="flex-1">
@@ -346,12 +388,11 @@
         </div>
     </section>
 
-    <!-- ================= FOREVER IN OUR HEARTS BANNER ================= -->
     <section class="max-w-[1140px] mx-auto px-6 py-6">
-        <div class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#4A153B] via-[#7A285C] to-[#F28C45] py-10 px-6 text-center text-white shadow-md">
+        <div
+            class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#4A153B] via-[#7A285C] to-[#F28C45] py-10 px-6 text-center text-white shadow-md">
             <div class="absolute inset-0 opacity-25">
-                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
-                    alt="Sunset Tree" class="w-full h-full object-cover" />
+                <img src="../images/all.jpg" alt="Sunset Tree" class="w-full h-full object-cover" />
             </div>
             <div class="relative z-10">
                 <div class="flex items-center justify-center gap-2 mb-2">

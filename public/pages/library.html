@@ -5,20 +5,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>HopeCare | Document Library</title>
-
-    <!-- Tailwind CDN باش يخدم مباشرة -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Google Fonts -->
+    <link rel="stylesheet" href="../css/output.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
     <style>
         body {
             font-family: 'Poppins', sans-serif;
@@ -103,7 +97,7 @@
                     اكتشف موارد مفيدة ومعلومات موثوقة حول السرطان.
                 </p>
 
-                <!-- Search Bar -->
+            
                 <div class="bg-white rounded-full p-1.5 flex items-center shadow-md max-w-md border border-pink-100">
                     <i class="fa-solid fa-magnifying-glass text-[#E85A91] ml-3 text-sm"></i>
                     <input type="text" placeholder="Search for documents..."
@@ -114,11 +108,9 @@
                     </button>
                 </div>
             </div>
-
-            <!-- Right Image -->
             <div class="hidden lg:block lg:col-span-5">
-                <div class="rounded-3xl overflow-hidden shadow-md h-[240px]">
-                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=85"
+                <div class="rounded-3xl overflow-hidden shadow-md h-60">
+                    <img src="../images/ayoub.jgp.avif"
                         alt="Document Library" class="w-full h-full object-cover" />
                 </div>
             </div>
@@ -126,21 +118,20 @@
         </div>
     </section>
 
-    <!-- ================= DOCUMENT CARDS ================= -->
     <main class="max-w-[1140px] mx-auto px-6 py-10">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-            <!-- Card 01 -->
+           
             <div
                 class="bg-white rounded-2xl shadow-sm border border-pink-100/80 p-4 flex gap-4 items-center hover:shadow-md transition">
                 <div class="w-28 h-28 rounded-xl overflow-hidden shrink-0 bg-pink-50">
-                    <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=400&q=80"
+                    <img src="../images/photo-12.jpg"
                         alt="Cancer Awareness" class="w-full h-full object-cover" />
                 </div>
                 <div class="flex-1">
                     <h3 class="font-extrabold text-[14px] text-[#401A35] leading-tight">01. Cancer Awareness Guides</h3>
-                    <p class="text-[12px] font-bold text-[#E85A91] mb-1" dir="rtl">أدلة التوعية بالسرطان</p>
-                    <p class="text-[10.5px] text-[#5b4254] leading-snug mb-2" dir="rtl">
+                    <p class="text-[13px] font-bold text-[#E85A91] mb-1" dir="rtl">أدلة التوعية بالسرطان</p>
+                    <p class="text-[13px] text-[#5b4254] leading-snug mb-2" dir="rtl">
                         معلومات حول أنواع السرطان، الأعراض والكشف المبكر.
                     </p>
                     <a href="#"
@@ -152,17 +143,17 @@
                 </div>
             </div>
 
-            <!-- Card 02 -->
+         
             <div
                 class="bg-white rounded-2xl shadow-sm border border-pink-100/80 p-4 flex gap-4 items-center hover:shadow-md transition">
                 <div class="w-28 h-28 rounded-xl overflow-hidden shrink-0 bg-pink-50">
-                    <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=400&q=80"
+                    <img src="../images/houcin.jpg"
                         alt="Treatment Information" class="w-full h-full object-cover" />
                 </div>
                 <div class="flex-1">
                     <h3 class="font-extrabold text-[14px] text-[#401A35] leading-tight">02. Treatment Information</h3>
-                    <p class="text-[12px] font-bold text-[#E85A91] mb-1" dir="rtl">معلومات العلاج</p>
-                    <p class="text-[10.5px] text-[#5b4254] leading-snug mb-2" dir="rtl">
+                    <p class="text-[13px] font-bold text-[#E85A91] mb-1" dir="rtl">معلومات العلاج</p>
+                    <p class="text-[13px] text-[#5b4254] leading-snug mb-2" dir="rtl">
                         أدلة مبسطة حول طرق العلاج والرعاية الطبية.
                     </p>
                     <a href="#"
@@ -174,18 +165,18 @@
                 </div>
             </div>
 
-            <!-- Card 03 -->
+        
             <div
                 class="bg-white rounded-2xl shadow-sm border border-pink-100/80 p-4 flex gap-4 items-center hover:shadow-md transition">
                 <div class="w-28 h-28 rounded-xl overflow-hidden shrink-0 bg-pink-50">
-                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=400&q=80"
+                    <img src="../images/photo-ana.jpg"
                         alt="Healthy Lifestyle" class="w-full h-full object-cover" />
                 </div>
                 <div class="flex-1">
                     <h3 class="font-extrabold text-[14px] text-[#401A35] leading-tight">03. Healthy Lifestyle Resources
                     </h3>
-                    <p class="text-[12px] font-bold text-[#E85A91] mb-1" dir="rtl">موارد نمط الحياة الصحي</p>
-                    <p class="text-[10.5px] text-[#5b4254] leading-snug mb-2" dir="rtl">
+                    <p class="text-[13px] font-bold text-[#E85A91] mb-1" dir="rtl">موارد نمط الحياة الصحي</p>
+                    <p class="text-[13px] text-[#5b4254] leading-snug mb-2" dir="rtl">
                         التغذية، النشاط البدني والعناية بالصحة.
                     </p>
                     <a href="#"
@@ -197,17 +188,16 @@
                 </div>
             </div>
 
-            <!-- Card 04 -->
             <div
                 class="bg-white rounded-2xl shadow-sm border border-pink-100/80 p-4 flex gap-4 items-center hover:shadow-md transition">
                 <div class="w-28 h-28 rounded-xl overflow-hidden shrink-0 bg-pink-50">
-                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=400&q=80"
+                    <img src="../images/nti.jpg"
                         alt="Patient & Family" class="w-full h-full object-cover" />
                 </div>
                 <div class="flex-1">
                     <h3 class="font-extrabold text-[14px] text-[#401A35] leading-tight">04. Patient & Family Guides</h3>
-                    <p class="text-[12px] font-bold text-[#E85A91] mb-1" dir="rtl">أدلة المرضى والعائلات</p>
-                    <p class="text-[10.5px] text-[#5b4254] leading-snug mb-2" dir="rtl">
+                    <p class="text-[13px] font-bold text-[#E85A91] mb-1" dir="rtl">أدلة المرضى والعائلات</p>
+                    <p class="text-[13px] text-[#5b4254] leading-snug mb-2" dir="rtl">
                         موارد تساعد المرضى وعائلاتهم خلال رحلة العلاج.
                     </p>
                     <a href="#"
@@ -219,18 +209,18 @@
                 </div>
             </div>
 
-            <!-- Card 05 -->
+      
             <div
                 class="bg-white rounded-2xl shadow-sm border border-pink-100/80 p-4 flex gap-4 items-center hover:shadow-md transition">
                 <div class="w-28 h-28 rounded-xl overflow-hidden shrink-0 bg-pink-50">
-                    <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=400&q=80"
+                    <img src="../images/homa.jpg"
                         alt="Emotional Support" class="w-full h-full object-cover" />
                 </div>
                 <div class="flex-1">
                     <h3 class="font-extrabold text-[14px] text-[#401A35] leading-tight">05. Emotional Support Resources
                     </h3>
-                    <p class="text-[12px] font-bold text-[#E85A91] mb-1" dir="rtl">موارد الدعم النفسي</p>
-                    <p class="text-[10.5px] text-[#5b4254] leading-snug mb-2" dir="rtl">
+                    <p class="text-[13px] font-bold text-[#E85A91] mb-1" dir="rtl">موارد الدعم النفسي</p>
+                    <p class="text-[13px] text-[#5b4254] leading-snug mb-2" dir="rtl">
                         نصائح وموارد للدعم النفسي والعاطفي.
                     </p>
                     <a href="#"
@@ -242,17 +232,16 @@
                 </div>
             </div>
 
-            <!-- Card 06 -->
-            <div
+                 <div
                 class="bg-white rounded-2xl shadow-sm border border-pink-100/80 p-4 flex gap-4 items-center hover:shadow-md transition">
                 <div class="w-28 h-28 rounded-xl overflow-hidden shrink-0 bg-pink-50">
-                    <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=400&q=80"
+                    <img src="../images/ntoma.jpg"
                         alt="Downloadable Documents" class="w-full h-full object-cover" />
                 </div>
                 <div class="flex-1">
                     <h3 class="font-extrabold text-[14px] text-[#401A35] leading-tight">06. Downloadable Documents</h3>
-                    <p class="text-[12px] font-bold text-[#E85A91] mb-1" dir="rtl">وثائق قابلة للتحميل</p>
-                    <p class="text-[10.5px] text-[#5b4254] leading-snug mb-2" dir="rtl">
+                    <p class="text-[13px] font-bold text-[#E85A91] mb-1" dir="rtl">وثائق قابلة للتحميل</p>
+                    <p class="text-[13px] text-[#5b4254] leading-snug mb-2 " dir="rtl">
                         ملفات PDF، كتيبات ومراجع مفيدة.
                     </p>
                     <a href="#"
@@ -267,15 +256,14 @@
         </div>
     </main>
 
-    <!-- ================= BOTTOM TAGLINE ================= -->
-    <section class="max-w-[1140px] mx-auto px-6 pb-8 flex items-center justify-between">
+    <section class="max-w-285 mx-auto px-6 pb-8 flex items-center justify-between">
         <p class="text-[#E85A91] font-extrabold italic text-[18px]">
             Knowledge · Support · Hope
         </p>
         <i class="fa-regular fa-heart text-[#E85A91] text-2xl"></i>
     </section>
 
-    <!-- ================= FOOTER (LI 3TITK) ================= -->
+
     <footer class="bg-[#401A35] text-white pt-16 px-8 mt-2">
         <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
             <div>
